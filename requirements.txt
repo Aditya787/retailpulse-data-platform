@@ -1,0 +1,37 @@
+
+# Core Data Engineering
+pyspark==4.2.0
+delta_spark==4.4.1
+py4j==0.10.9.9
+
+# Data Processing
+pandas==2.3.3
+numpy==2.5.5
+pyarrow==26.0.1
+
+# Data Generation
+Faker==40.63.0
+
+# Database Connectivity
+psycopg2-binary==2.9.13
+SQLAlchemy==2.1.9
+
+# Configuration
+python-dotenv==1.2.4
+PyYAML==6.0.4
+
+# Monitoring Dashboard
+streamlit
+
+# Testing
+pytest==9.2.0
+
+# Utilities
+python-dateutil==4.0.0
+pytz==2026.6
+tzdata==2026.6
+packaging==26.4
+typing_extensions==4.16.0
+importlib_metadata==8.7.1
+zipp==4.1.2
+streamlit==1.51.0
